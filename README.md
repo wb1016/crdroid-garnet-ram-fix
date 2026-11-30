@@ -58,10 +58,8 @@ The watchdog re-applies any setting that gets reset (default: every 60 s, reads 
 
 ## Uninstall
 
-`uninstall.sh` deletes the module's DeviceConfig overrides (only the keys the module
-manages  the ROM's own `thrashing_limit_critical` override is left alone), re-enables
-DeviceConfig sync and removes `/data/adb/crdroid-garnet-ram-fix`. Runtime `resetprop` and
-sysctl changes vanish at reboot.
+`uninstall.sh` deletes the module's DeviceConfig overrides, re-enables DeviceConfig sync and removes `/data/adb/crdroid-garnet-ram-fix`.
+Runtime `resetprop` and sysctl changes are gone at reboot.
 
 ## Layout
 
